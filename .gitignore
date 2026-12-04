@@ -30,3 +30,5 @@ coverage/
 
 # Certificates
 *.pem
+
+package-lock.json
